@@ -2,7 +2,7 @@
 
 这是专为 [antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer) 打造的**零第三方依赖、单一挂载点隔离**的独立扩展包。  
 所有个人功能代码均独立存放在本仓库 `modules/` 中，仅通过 **1 个单文件 + 3 行钩子**接入宿主仓库，让你在随时拉取上游新版时几乎零合并冲突。
-直接让你的Agent读取 AGENT.md 文件安装。
+直接让你的Agent读取 AGENTS.md 文件安装。
 
 ## 包含功能模块（共 11 个模块，9 项可独立开关）
 
