@@ -1,0 +1,76 @@
+{
+  "name": "antigravity-custom-extensions",
+  "displayName": "Antigravity 个人效率扩展包",
+  "version": "1.0.0",
+  "description": "面向 antigravity-context-viewer 的单一挂载点独立扩展包，零第三方依赖，可随时无冲突同步上游仓库。",
+  "hostHookPlaceholder": "  /* @INSERT_CUSTOM_EXTENSIONS_BUNDLE */",
+  "bundleFilename": "custom-extensions-bundle.js",
+  "modules": [
+    {
+      "file": "custom-suite-manager.js",
+      "managedKey": null,
+      "cleanupGlobal": "__AG_CUSTOM_SUITE_CLEANUP__",
+      "role": "core-manager"
+    },
+    {
+      "file": "sidebar-quick-prompts.js",
+      "managedKey": "quickPrompts",
+      "cleanupGlobal": "__AG_SIDEBAR_QUICK_PROMPTS_CLEANUP__",
+      "role": "managed"
+    },
+    {
+      "file": "sidebar-pomodoro.js",
+      "managedKey": "pomodoro",
+      "cleanupGlobal": "__AG_SIDEBAR_POMODORO_CLEANUP__",
+      "role": "managed"
+    },
+    {
+      "file": "chat-outline-toc.js",
+      "managedKey": "chatOutline",
+      "cleanupGlobal": "__AG_CHAT_OUTLINE_CLEANUP__",
+      "role": "managed"
+    },
+    {
+      "file": "chat-enhancements.js",
+      "managedKey": "chatEnhancements",
+      "cleanupGlobal": "__AG_CHAT_ENHANCEMENTS_CLEANUP__",
+      "role": "managed"
+    },
+    {
+      "file": "right-bubble-workspace.js",
+      "managedKey": "pocket",
+      "cleanupGlobal": "__AG_RIGHT_BUBBLE_WORKSPACE_CLEANUP__",
+      "role": "managed"
+    },
+    {
+      "file": "task-completion-notifier.js",
+      "managedKey": "taskNotifier",
+      "cleanupGlobal": "__AG_TASK_NOTIFIER_CLEANUP__",
+      "role": "managed"
+    },
+    {
+      "file": "export-studio.js",
+      "managedKey": "exportStudio",
+      "cleanupGlobal": "__AG_EXPORT_STUDIO_CLEANUP__",
+      "role": "managed"
+    },
+    {
+      "file": "citation-assistant.js",
+      "managedKey": "citationAssistant",
+      "cleanupGlobal": "__AG_CITATION_ASSISTANT_CLEANUP__",
+      "role": "managed"
+    },
+    {
+      "file": "focus-analytics.js",
+      "managedKey": "focusAnalytics",
+      "cleanupGlobal": "__AG_FOCUS_ANALYTICS_CLEANUP__",
+      "role": "managed"
+    },
+    {
+      "file": "sidebar-utility-dock.js",
+      "managedKey": null,
+      "cleanupGlobal": "__AG_SIDEBAR_UTILITY_DOCK_CLEANUP__",
+      "role": "entry-dock"
+    }
+  ]
+}

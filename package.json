@@ -1,0 +1,17 @@
+{
+  "name": "antigravity-custom-extensions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone zero-dependency extension pack for antigravity-context-viewer using a single mount hook.",
+  "scripts": {
+    "build": "node scripts/build-bundle.js",
+    "apply": "node scripts/apply.js",
+    "unapply": "node scripts/apply.js --unapply",
+    "check": "node scripts/apply.js --check",
+    "install:host": "node scripts/apply.js --install",
+    "test": "node --test test/extensions.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
